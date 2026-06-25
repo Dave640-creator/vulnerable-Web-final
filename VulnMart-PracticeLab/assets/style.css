@@ -1,0 +1,17 @@
+body { font-family: 'Segoe UI', Arial, sans-serif; max-width: 800px; margin: 30px auto; padding: 0 16px; background: #0f1117; color: #e6e6e6; }
+header { border-bottom: 2px solid #2a2d3a; padding-bottom: 12px; margin-bottom: 20px; }
+h1 { color: #6ee7b7; margin-bottom: 4px; }
+.warn { color: #f59e0b; font-size: 13px; margin: 0; }
+nav a { color: #93c5fd; margin-right: 12px; text-decoration: none; font-size: 14px; }
+nav a:hover { text-decoration: underline; }
+h2 { color: #93c5fd; }
+input, textarea, button { padding: 6px 10px; margin: 4px 0; border-radius: 4px; border: 1px solid #3a3f51; background: #1a1d29; color: #e6e6e6; }
+button { background: #2563eb; color: white; border: none; cursor: pointer; }
+button:hover { background: #1d4ed8; }
+.error { color: #f87171; background: #1f1010; padding: 8px; border-radius: 4px; }
+.hint { background: #14202b; border-left: 3px solid #38bdf8; padding: 10px; font-size: 13px; }
+code, pre { background: #0a0c12; color: #a5f3fc; padding: 2px 6px; border-radius: 4px; }
+pre { padding: 10px; overflow-x: auto; }
+a { color: #93c5fd; }
+table { border-color: #3a3f51; margin: 10px 0; }
+.comments p { background: #161925; padding: 6px 10px; border-radius: 4px; }

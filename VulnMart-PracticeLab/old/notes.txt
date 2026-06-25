@@ -1,0 +1,3 @@
+TODO migrate this to the password manager before launch
+support account: support@vulnmart.test / Supp0rt_Temp2023
+remove this file before going live!!

